@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Made by Human</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Основное меню">
+      <div class="navigation__group">
+        <a href="#about">о нас</a>
+        <a href="#skills">наши навыки</a>
+      </div>
+      <div class="navigation__group navigation__group--people">
+        <a href="#zhenya">Женя</a>
+        <a href="#zahar">Захар</a>
+        <a href="#liza">Лиза</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 class="hero-title" id="hero-title" aria-label="Made by Human">
+        <img class="hero-title__letter hero-title__letter--m" src="page1/main%20page/letters/m.svg" alt="" aria-hidden="true">
+        <img class="hero-title__letter hero-title__letter--m2" src="page1/main%20page/letters/m2.svg" alt="" aria-hidden="true">
+        <img class="hero-title__letter hero-title__letter--a1" src="page1/main%20page/letters/a1.svg" alt="" aria-hidden="true">
+        <img class="hero-title__letter hero-title__letter--d" src="page1/main%20page/letters/d.svg" alt="" aria-hidden="true">
+        <img class="hero-title__letter hero-title__letter--e" src="page1/main%20page/letters/e.svg" alt="" aria-hidden="true">
+        <img class="hero-title__letter hero-title__letter--b" src="page1/main%20page/letters/b.svg" alt="" aria-hidden="true">
+        <img class="hero-title__letter hero-title__letter--y" src="page1/main%20page/letters/y.svg" alt="" aria-hidden="true">
+        <img class="hero-title__letter hero-title__letter--h" src="page1/main%20page/letters/h.svg" alt="" aria-hidden="true">
+        <img class="hero-title__letter hero-title__letter--u" src="page1/main%20page/letters/u.svg" alt="" aria-hidden="true">
+        <img class="hero-title__letter hero-title__letter--a2" src="page1/main%20page/letters/a2.svg" alt="" aria-hidden="true">
+        <img class="hero-title__letter hero-title__letter--n" src="page1/main%20page/letters/n.svg" alt="" aria-hidden="true">
+      </h1>
+      <div class="hero-about">
+        <p>Сделано людьми. Проверено кодом.</p>
+      </div>
+
+      <button class="hero-letter" type="button" aria-label="Прочти письмо" aria-haspopup="dialog" aria-controls="motivation-letter">
+        <img class="hero-letter__envelope" src="page1/main%20page/letter%20main.svg" alt="">
+        <img class="hero-letter__arrow" src="page1/main%20page/line%20main.svg" alt="">
+        <img class="hero-letter__label" src="page1/main%20page/прочти.svg" alt="">
+      </button>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="about-section__layout">
+        <h2 class="about-section__title" id="about-title">
+          <img src="page2/о%20нас.svg" alt="о нас" width="48" height="14">
+        </h2>
+        <div class="about-section__intro">
+          <img src="page1/main%20page/symbol%20main.svg" alt="" class="about-section__symbol">
+          <p>Привет! Мы три студента Топ-ИТ в Томском политехе.<br class="about-section__break">
+            Один анализирует, другой рисует, третий спрашивает: «А оно работает?»</p>
+        </div>
+
+        <div class="about-section__portrait">
+        <svg class="about-section__circle" viewBox="394 211 421 449" role="img" aria-label="Три человека, много идей и один общий дедлайн">
+          <defs>
+            <path id="about-curve-left" d="M 665 644 C 472 632, 323 440, 466 264"/>
+            <path id="about-curve-right" d="M 571 604 C 801 591, 890 369, 713 222"/>
+          </defs>
+          <text><textPath href="#about-curve-left" textLength="538" lengthAdjust="spacing">Лиза проверяет гипотезы, Захар выбирает оттенки, Женя чинит то, что ещё вчера работало.</textPath></text>
+          <text><textPath href="#about-curve-right" textLength="550" lengthAdjust="spacing">Три человека, много идей, один общий дедлайн и подозрительно много открытых вкладок.</textPath></text>
+        </svg>
+        <figure class="about-section__snapshot">
+          <img src="page1/main%20page/symbol%20main.svg" alt="Эмблема команды">
+          <figcaption>Фото пока проявляется ♡</figcaption>
+        </figure>
+        </div>
+
+        <p class="about-section__note">Лиза отвечает за логику, Женя — за то, чтобы всё заработало, Захар — за то, чтобы это хотелось открывать. Вместе идём от гипотезы до релиза. Иногда через десять версий, но куда без этого?</p>
+      </div>
+    </section>
+
+    <section class="liza-section" id="liza" aria-labelledby="liza-title">
+      <span id="skills"></span>
+      <div class="liza-section__layout">
+        <div class="liza-section__paper-left">
+          <p><strong>Скиллы:</strong><br>Аналитика<br>R&amp;D<br>Робототехника<br>Моделирование<br>Python<br>SQL</p>
+        </div>
+        <div class="liza-section__paper-right">
+          <p><strong>Из научного блокнота</strong><br>VK · гибкие сенсоры<br>Kitchen Helper · Touch Space<br>Хакатоны и геймджемы</p>
+        </div>
+        <div class="liza-section__photo-placeholder" aria-hidden="true"></div>
+
+        <article class="liza-card">
+          <h2 class="liza-card__title" id="liza-title" aria-label="Liza">
+            <img class="liza-card__letter liza-card__letter--l" src="page%203/l.svg" alt="" aria-hidden="true">
+            <img class="liza-card__letter liza-card__letter--i" src="page%203/i.svg" alt="" aria-hidden="true">
+            <img class="liza-card__letter liza-card__letter--z" src="page%203/z.svg" alt="" aria-hidden="true">
+            <img class="liza-card__letter liza-card__letter--a" src="page%203/a.svg" alt="" aria-hidden="true">
+          </h2>
+          <p class="liza-card__description"><strong>Аналитик и исследователь.</strong><br>Превращает хаос в план, а «кажется, работает» — в результаты эксперимента.<br><button class="profile-link" type="button" data-details="liza-details">Навыки и проекты ↗</button></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="zhenya-section" id="zhenya" aria-labelledby="zhenya-title">
+      <div class="zhenya-section__pin">
+      <div class="zhenya-section__layout">
+        <article class="zhenya-card">
+          <h2 class="zhenya-card__title" id="zhenya-title" aria-label="Zhenya">
+            <img class="zhenya-card__letter zhenya-card__letter--z" src="page4/z.svg" alt="" aria-hidden="true">
+            <img class="zhenya-card__letter zhenya-card__letter--h" src="page4/h.svg" alt="" aria-hidden="true">
+            <img class="zhenya-card__letter zhenya-card__letter--e" src="page4/e.svg" alt="" aria-hidden="true">
+            <img class="zhenya-card__letter zhenya-card__letter--n" src="page4/n.svg" alt="" aria-hidden="true">
+            <img class="zhenya-card__letter zhenya-card__letter--y" src="page4/y.svg" alt="" aria-hidden="true">
+            <img class="zhenya-card__letter zhenya-card__letter--a" src="page4/a.svg" alt="" aria-hidden="true">
+          </h2>
+          <p class="zhenya-card__description"><strong>Тимлид и человек-оркестр.</strong><br>Держит команду в тонусе, пишет код и умеет сохранять чувство юмора даже за два часа до дедлайна.<br><button class="profile-link" type="button" data-details="zhenya-details">Навыки и проекты ↗</button></p>
+        </article>
+        <div class="zhenya-section__blue-paper"><p><strong>Что делал</strong><br>Таблички ТПУ · Bounce Club · VK · хакатоны</p></div>
+        <div class="zhenya-section__paper"><img src="page4/paper.svg" alt=""><div class="zhenya-paper-copy"><strong>Что умею</strong><br>C#, Python, SQL, JavaScript, API, Git.<br><button class="profile-link" type="button" data-details="zhenya-details">Читать дальше ↗</button></div></div>
+      </div>
+      </div>
+    </section>
+
+    <section class="zahar-section" id="zahar" aria-labelledby="zahar-title">
+      <div class="zahar-section__layout">
+        <div class="zahar-notebook">
+          <h2 class="zahar-notebook__title" id="zahar-title" aria-label="Zahar">
+            <img class="zahar-notebook__letter zahar-notebook__letter--z" src="page5/z.svg" alt="" aria-hidden="true">
+            <img class="zahar-notebook__letter zahar-notebook__letter--a1" src="page%203/a.svg" alt="" aria-hidden="true">
+            <img class="zahar-notebook__letter zahar-notebook__letter--h" src="page5/h.svg" alt="" aria-hidden="true">
+            <img class="zahar-notebook__letter zahar-notebook__letter--a2" src="page5/a.svg" alt="" aria-hidden="true">
+            <img class="zahar-notebook__letter zahar-notebook__letter--r" src="page5/r.svg" alt="" aria-hidden="true">
+          </h2>
+          <p class="zahar-notebook__description"><strong>Дизайнер.</strong><br>Придаёт сложным идеям форму, цвет и характер. Может полчаса выбирать между двумя почти одинаковыми оттенками розового. И да, разница есть.</p>
+          <p class="zahar-notebook__note">Figma, UI/UX, айдентика, типографика и прототипы. Красиво — это когда ещё и удобно.<br><button class="profile-link" type="button" data-details="zahar-details">Навыки и проекты ↗</button></p>
+        </div>
+        <button type="button" class="zahar-section__paper" aria-label="Раскрыть жёлтую записку Захара" aria-expanded="false">
+          <img src="page5/page-full.svg" alt="" class="zahar-section__paper-image">
+          <span class="zahar-paper-copy">Проекты: Bounce Club, Made by Human, коммерческий дизайн, VK и хакатоны. ♡</span>
+        </button>
+        <div class="zahar-section__hint" aria-hidden="true">
+          <img src="page5/Vector%201273.svg" alt="" class="zahar-section__arrow">
+          <img src="page5/наведи.svg" alt="" class="zahar-section__label">
+        </div>
+      </div>
+    </section>
+
+    <section class="letter-section" id="letter" aria-label="Письмо команды">
+      <div class="letter-section__layout">
+        <img class="letter-section__flap" src="page%206/envelope-flap.svg" alt="">
+        <img class="letter-section__back" src="page%206/Mask%20group1.svg" alt="">
+        <button type="button" class="letter-project letter-section__photo letter-section__photo--top" data-details="science-projects"><img src="page%206/img3.svg" alt=""><span>Наука и ИИ<br><small>Роборука, Kitchen Helper, AI-трекер</small></span></button>
+        <button type="button" class="letter-project letter-section__note" data-details="campus-projects"><img src="page%206/Frame%2034.svg" alt=""><span>Кампус<br><small>Таблички, панели, общежития</small></span></button>
+        <button type="button" class="letter-project letter-section__photo letter-section__photo--center" data-details="product-projects"><img src="page%206/image.svg" alt=""><span>Цифровые продукты<br><small>Touch Space, автоматизация, B2B</small></span></button>
+        <button type="button" class="letter-project letter-section__photo letter-section__photo--left" data-details="hackathon-projects"><img src="page%206/image2.svg" alt=""><span>Хакатоны и игры<br><small>ВТБ, фруктовый слэшер, геймджем</small></span></button>
+        <img class="letter-section__front" src="page%206/Mask%20group.svg" alt="">
+      </div>
+    </section>
+
+    <!-- Временные якоря для следующих блоков лендинга. -->
+    <div class="next-block">
+    </div>
+  </main>
+  <footer class="site-footer" id="contacts">
+    <div class="site-footer__layout">
+      <div class="site-footer__contacts">
+        <h2>Контакты</h2>
+        <address>
+          <div>Tel: <a href="tel:+79502618528">79502618528</a></div>
+          <div>Email: <a href="mailto:zaharrem@mail.ru">zaharrem@mail.ru</a></div>
+        </address>
+      </div>
+
+      <img class="site-footer__symbol" src="down/sybmol.svg" alt="">
+
+      <nav class="site-footer__navigation" aria-label="Навигация в подвале">
+        <a href="#about">о нас</a>
+        <img src="down/Union.svg" alt="">
+        <a href="#liza">Лиза</a>
+        <img src="down/Union.svg" alt="">
+        <a href="#zhenya">Женя</a>
+        <img src="down/Union.svg" alt="">
+        <a href="#zahar">Захар</a>
+      </nav>
+    </div>
+    <div class="footer-brand">
+      <div class="footer-brand__layout" role="img" aria-label="Made by Human">
+        <img class="footer-brand__letter footer-brand__letter--m" src="page1/main%20page/letters/m.svg" alt="" aria-hidden="true">
+        <img class="footer-brand__letter footer-brand__letter--a1" src="page1/main%20page/letters/a1.svg" alt="" aria-hidden="true">
+        <img class="footer-brand__letter footer-brand__letter--d" src="page1/main%20page/letters/d.svg" alt="" aria-hidden="true">
+        <img class="footer-brand__letter footer-brand__letter--e" src="page1/main%20page/letters/e.svg" alt="" aria-hidden="true">
+        <img class="footer-brand__letter footer-brand__letter--b" src="page1/main%20page/letters/b.svg" alt="" aria-hidden="true">
+        <img class="footer-brand__letter footer-brand__letter--y" src="page1/main%20page/letters/y.svg" alt="" aria-hidden="true">
+        <img class="footer-brand__letter footer-brand__letter--m2" src="page1/main%20page/letters/m2.svg" alt="" aria-hidden="true">
+        <img class="footer-brand__letter footer-brand__letter--h" src="page1/main%20page/letters/h.svg" alt="" aria-hidden="true">
+        <img class="footer-brand__letter footer-brand__letter--u" src="page1/main%20page/letters/u.svg" alt="" aria-hidden="true">
+        <img class="footer-brand__letter footer-brand__letter--a2" src="page1/main%20page/letters/a2.svg" alt="" aria-hidden="true">
+        <img class="footer-brand__letter footer-brand__letter--n" src="page1/main%20page/letters/n.svg" alt="" aria-hidden="true">
+      </div>
+    </div>
+  </footer>
+  <dialog class="motivation-letter" id="motivation-letter" aria-labelledby="motivation-title">
+    <form method="dialog">
+      <button class="motivation-letter__close" aria-label="Закрыть письмо">×</button>
+    </form>
+    <h2 id="motivation-title">Почему мы участвуем</h2>
+    <p>Здравствуйте! Мы — Made by Human, три студента программы Топ-ИТ Томского политехнического университета.</p>
+    <p>В эпоху готовых шаблонов и нейросетей нам хочется не просто получить красивый результат, а понимать, как и почему он работает. Мы любим придумывать, проверять идеи и собирать их своими руками — даже если для этого приходится десять раз переделывать первый вариант.</p>
+    <p>За плечами у нас хакатоны, разработка, дизайн и научная работа в робототехнике. На «Волга.ТОП» мы идём, чтобы проверить себя как команду: сможем ли мы превратить идею в полноценный продукт с нуля? И желательно хотя бы раз закончить раньше дедлайна.</p>
+    <p>С любовью,<br>Made by Human ♡</p>
+  </dialog>
+  <dialog class="motivation-letter details-dialog" id="details-dialog" aria-labelledby="details-title">
+    <form method="dialog"><button class="motivation-letter__close" aria-label="Закрыть">×</button></form>
+    <h2 id="details-title"></h2>
+    <div id="details-body"></div>
+  </dialog>
+
+  <template id="liza-details" data-title="Лиза — голос разума">
+    <h3>Скиллы</h3><p>Системный и продуктовый анализ, R&amp;D, робототехника, физическое моделирование, Python, SQL, проектирование баз данных и пользовательских сценариев. Если гипотеза не прошла проверку, Лиза уже придумала следующую.</p>
+    <h3>Что делала</h3><ul><li>Практика в VK: продуктовые и аналитические задачи.</li><li>Носимые сенсоры и робототехника: исследовательская работа на стыке инженерии и нанотехнологий.</li><li>Kitchen Helper AI и Touch Space.</li><li>ВТБ, B2B-хакатоны и геймджемы.</li></ul>
+  </template>
+  <template id="zhenya-details" data-title="Женя — человек-оркестр">
+    <h3>Скиллы</h3><p>C#, Python, SQL, HTML, CSS, JavaScript, REST API, Git, командная разработка и организация работы. Любит вопрос «а что, если попробовать вот так?» — особенно когда до сдачи осталось два часа.</p>
+    <h3>Что делал</h3><ul><li>Практика в VK и командная разработка.</li><li>Информационные панели и умные таблички ТПУ: руководство разработкой, интеграция API.</li><li>Серверная часть Bounce Club, MVP на хакатонах и игровые прототипы.</li><li>Техническая реализация сайта Made by Human.</li></ul>
+  </template>
+  <template id="zahar-details" data-title="Захар — эстетика с логикой">
+    <h3>Скиллы</h3><p>UI/UX, дизайн-системы, Figma, графический дизайн, скрапбукинг, брендинг, типографика, иллюстрация и интерактивные прототипы. Да, отступы действительно имеют значение.</p>
+    <h3>Что делал</h3><ul><li>Практика в VK, знакомство с дизайн-процессами бигтеха.</li><li>Коммерческие веб-интерфейсы, айдентика и промо-графика.</li><li>Дизайн Bounce Club и визуальная концепция Made by Human.</li><li>Хакатоны ВТБ, B2B и геймджемы: интерфейсы с нуля в условиях дедлайна.</li></ul>
+  </template>
+  <template id="science-projects" data-title="Наука и искусственный интеллект">
+    <h3>Роборука на основе носимых технологий</h3><p>Сенсоры считывают движения кисти, а механическая рука повторяет их. Робототехника, нанотехнологии и инженерия в одном проекте.</p>
+    <h3>Kitchen Helper AI</h3><p>Ассистент подбирает рецепты по продуктам, предпочтениям и планам питания. Когда в холодильнике три ингредиента, а хочется шедевр.</p>
+    <h3>AI-трекер здорового образа жизни</h3><p>Помощник для наблюдения за активностью, режимом и самочувствием, который анализирует динамику привычек.</p>
+  </template>
+  <template id="campus-projects" data-title="Цифровой кампус">
+    <h3>Интерактивные информационные панели ТПУ</h3><p>Сенсорная навигация, актуальное расписание и информация для студентов и преподавателей прямо в корпусах.</p>
+    <h3>Умные таблички занятости аудиторий</h3><p>Электронные дисплеи у дверей синхронизируются с расписанием: видно, свободен ли кабинет и какая пара идёт сейчас.</p>
+    <h3>Сервис для общежитий ТПУ</h3><p>Идея цифровизации повседневных бытовых процессов — от бронирования общих пространств до общения с администрацией.</p>
+  </template>
+  <template id="product-projects" data-title="Цифровые продукты">
+    <h3>Touch Space</h3><p>Образовательная платформа для организации учебного пространства: от архитектуры и пользовательских сценариев до практического внедрения.</p>
+    <h3>Автоматизация банковских процессов и таблиц</h3><p>Инструмент для обработки больших массивов данных и сверки отчётности, чтобы меньше времени уходило на ручную работу.</p>
+    <h3>B2B-платформа для бизнеса</h3><p>Рабочий прототип корпоративного сервиса: аналитика воронки, клиентские сценарии и интерфейс для оптимизации бизнес-процессов.</p>
+  </template>
+  <template id="hackathon-projects" data-title="Хакатоны и игры">
+    <h3>Стратегическое моделирование развития ВТБ</h3><p>Продуктово-аналитический кейс: исследование рынка, гипотезы роста, риски и дорожная карта развития банковских сервисов.</p>
+    <h3>Аркадный фруктовый слэшер</h3><p>Игра с физикой разрезания фруктов, комбо-очками и сочной графикой. Ни один настоящий фрукт не пострадал.</p>
+    <h3>Игровой прототип за 48 часов</h3><p>От идеи и авторского визуала до играбельной сборки с оригинальной механикой. Два дня, много кофе и один рабочий билд.</p>
+  </template>
+  <script src="main.js" defer></script>
+</body>
+</html>
